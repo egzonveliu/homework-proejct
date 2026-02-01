@@ -1,1 +1,1 @@
-detyrat e shtepis
+Detyrat e Shtepis
